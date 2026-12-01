@@ -1,38 +1,73 @@
-# Hack The Box Learning
+# Hack The Box Academy 🔐
 
-This directory documents my practical cybersecurity learning and penetration testing exercises through Hack The Box (HTB).
+This directory documents my cybersecurity learning journey through Hack The Box Academy, including completed modules, practical exercises, technical notes, and hands-on skills development.
 
-## Learning Goals
+## 🎓 Completed Modules
 
-- Linux and Windows fundamentals
-- Network enumeration and reconnaissance
-- Service and port scanning
-- Vulnerability identification
-- Web application security
-- Exploitation techniques
-- Privilege escalation
-- Capture The Flag (CTF) challenges
+### 1. Intro to Academy
 
-## Completed Machines
+**Status:** Completed ✅
 
-| Machine | Difficulty | Skills Practised | Status      |
-| ------- | ---------- | ---------------- | ----------- |
-|         |            |                  | In Progress |
+**Topics Covered:**
 
-## Tools & Technologies
+- HTB Academy structure
+- Modules and module types
+- Cubes and sections
+- My Workstation
+- Exercises and exercise targets
+- Learning paths
+- Certifications and next steps
 
-- Nmap
-- Burp Suite
-- Metasploit
-- Netcat
-- Linux command-line tools
+**Achievement:** [View Certificate / Achievement](https://academy.hackthebox.com/achievement/3030681/15)
 
-## Notes & Write-ups
+### 2. Linux Fundamentals
 
-Documenting machine walkthroughs, methodologies, commands, findings, and lessons learned.
+**Status:** Completed ✅
 
-_Write-ups will respect Hack The Box's content-sharing rules and restrictions._
+**Topics Covered:**
 
-## Progress
+- Linux structure
+- Shell and command-line operations
+- Linux filesystem navigation
+- File and directory management
+- Linux administration
+- Service management
+- Permissions management
+- Linux networking
+- Linux hardening
+- Linux distributions and Solaris
 
-Currently exploring Hack The Box and developing practical penetration testing skills through authorized lab environments.
+**Achievement:** [View Certificate / Achievement](https://academy.hackthebox.com/achievement/3030681/18)
+
+## 🛠️ Technical Skills Practised
+
+- Linux command-line operations
+- Shell navigation
+- File and directory management
+- User and permission management
+- System information gathering
+- Linux networking fundamentals
+- Service management
+
+## 📚 Learning Resources
+
+- [Hack The Box Academy](https://academy.hackthebox.com/)
+- [Hack The Box](https://www.hackthebox.com/)
+
+## 🚀 Learning Progress
+
+| Module             | Platform    | Status    |
+| ------------------ | ----------- | --------- |
+| Intro to Academy   | HTB Academy | Completed |
+| Linux Fundamentals | HTB Academy | Completed |
+
+## 🎯 Next Learning Goals
+
+- Strengthen Linux administration skills
+- Develop networking knowledge
+- Learn information gathering and enumeration
+- Explore vulnerability assessment
+- Practise penetration testing
+- Complete more HTB Academy modules and hands-on challenges
+
+_This repository is continuously updated with new knowledge, practical exercises, and cybersecurity achievements._
