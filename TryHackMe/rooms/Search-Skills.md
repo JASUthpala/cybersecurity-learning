@@ -31,6 +31,6 @@ Developing an understanding of how internet-based resources can support cybersec
 
 ## Progress
 
-- [ ] Complete all room tasks
-- [ ] Document useful websites and services
-- [ ] Record practical exercises and findings
+-  Completed all room tasks
+-  Documented useful websites and services
+-  Recorded practical exercises and findings
